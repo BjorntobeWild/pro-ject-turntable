@@ -1,0 +1,155 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Pro-Ject platenspeler",
+        "description": "Vul het IP-adres van je streamende platenspeler in.",
+        "data": {
+          "host": "IP-adres"
+        },
+        "data_description": {
+          "host": "Het adres van de platenspeler in je netwerk. Je vindt het in de app Pro-Ject Control en in je router."
+        }
+      },
+      "reconfigure": {
+        "title": "Pro-Ject platenspeler",
+        "description": "Vul het nieuwe adres van deze platenspeler in.",
+        "data": {
+          "host": "IP-adres"
+        },
+        "data_description": {
+          "host": "Het adres van de platenspeler in je netwerk. Je vindt het in de app Pro-Ject Control en in je router."
+        }
+      },
+      "confirm": {
+        "title": "Pro-Ject platenspeler",
+        "description": "Wil je {name} op {host} toevoegen?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbinden lukt niet. Controleer het adres en of de platenspeler stroom heeft.",
+      "not_turntable": "Het apparaat antwoordt, maar lijkt geen streamende platenspeler van Pro-Ject."
+    },
+    "abort": {
+      "already_configured": "Deze platenspeler is al toegevoegd.",
+      "cannot_connect": "Verbinden lukt niet. Controleer het adres en of de platenspeler stroom heeft.",
+      "not_turntable": "Het apparaat antwoordt, maar lijkt geen streamende platenspeler van Pro-Ject.",
+      "unique_id_mismatch": "Dit is een andere platenspeler.",
+      "reconfigure_successful": "Het nieuwe adres is opgeslagen."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Wie mag instellingen wijzigen?",
+        "description": "Iedereen kan de platenspeler aan- en uitzetten. Hier kies je wie de andere instellingen mag wijzigen. Beheerders en automatiseringen mogen dat altijd.\n\nDit geldt alleen in Home Assistant. Iedereen in je netwerk kan nog steeds de app Pro-Ject Control of de webpagina van de platenspeler gebruiken.",
+        "data": {
+          "settings_access": "Instellingen wijzigen mag door",
+          "allowed_users": "Gekozen gebruikers"
+        },
+        "data_description": {
+          "allowed_users": "Alleen van belang bij “Beheerders en gekozen gebruikers”."
+        }
+      }
+    }
+  },
+  "selector": {
+    "settings_access": {
+      "options": {
+        "everyone": "Iedereen",
+        "admins": "Alleen beheerders",
+        "selected": "Beheerders en gekozen gebruikers"
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "power": {
+        "name": "Aan/uit"
+      },
+      "autoplay": {
+        "name": "Streamen zodra een plaat speelt"
+      },
+      "lossless": {
+        "name": "Geluid zonder kwaliteitsverlies"
+      },
+      "second_stream": {
+        "name": "Tweede stream"
+      },
+      "mute": {
+        "name": "Geluid uit"
+      },
+      "loudness": {
+        "name": "Loudness"
+      },
+      "equalizer": {
+        "name": "Equalizer"
+      }
+    },
+    "select": {
+      "auto_standby": {
+        "name": "Automatische stand-by",
+        "state": {
+          "off": "Uit",
+          "5_minutes": "5 minuten",
+          "10_minutes": "10 minuten",
+          "20_minutes": "20 minuten",
+          "30_minutes": "30 minuten"
+        }
+      },
+      "latency": {
+        "name": "Vertraging van de stream",
+        "state": {
+          "low": "Laag",
+          "medium": "Middel",
+          "high": "Hoog"
+        }
+      },
+      "language": {
+        "name": "Taal van de platenspeler",
+        "state": {
+          "english": "Engels",
+          "german": "Duits"
+        }
+      },
+      "autoplay_speaker": {
+        "name": "Speaker voor automatisch streamen",
+        "state": {
+          "none": "Geen"
+        }
+      }
+    },
+    "number": {
+      "volume": {
+        "name": "Volume"
+      },
+      "balance": {
+        "name": "Balans"
+      },
+      "bass": {
+        "name": "Bas"
+      },
+      "treble": {
+        "name": "Hoge tonen"
+      },
+      "equalizer_band": {
+        "name": "Equalizer {frequency} Hz"
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "De platenspeler antwoordt niet: {error}"
+    },
+    "write_failed": {
+      "message": "De platenspeler nam de wijziging niet aan: {error}"
+    },
+    "wrong_device": {
+      "message": "Het apparaat op dit adres is niet de platenspeler die is toegevoegd."
+    },
+    "not_allowed": {
+      "message": "Je mag de instellingen van de platenspeler niet wijzigen. Vraag het aan een beheerder van Home Assistant."
+    }
+  }
+}

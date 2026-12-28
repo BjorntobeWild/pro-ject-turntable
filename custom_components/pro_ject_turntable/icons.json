@@ -1,0 +1,26 @@
+{
+  "entity": {
+    "number": {
+      "balance": { "default": "mdi:scale-balance" },
+      "bass": { "default": "mdi:music-clef-bass" },
+      "equalizer_band": { "default": "mdi:tune-vertical" },
+      "treble": { "default": "mdi:music-clef-treble" },
+      "volume": { "default": "mdi:volume-high" }
+    },
+    "select": {
+      "auto_standby": { "default": "mdi:timer-off-outline" },
+      "autoplay_speaker": { "default": "mdi:speaker-play" },
+      "language": { "default": "mdi:translate" },
+      "latency": { "default": "mdi:timer-sand" }
+    },
+    "switch": {
+      "autoplay": { "default": "mdi:play-circle-outline" },
+      "equalizer": { "default": "mdi:equalizer" },
+      "lossless": { "default": "mdi:quality-high" },
+      "loudness": { "default": "mdi:volume-plus" },
+      "mute": { "default": "mdi:volume-off" },
+      "power": { "default": "mdi:record-player" },
+      "second_stream": { "default": "mdi:broadcast" }
+    }
+  }
+}

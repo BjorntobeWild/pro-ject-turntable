@@ -1,0 +1,19 @@
+{
+  "domain": "pro_ject_turntable",
+  "name": "Pro-Ject Streaming Turntable (local)",
+  "codeowners": ["@BjorntobeWild"],
+  "config_flow": true,
+  "documentation": "https://github.com/BjorntobeWild/pro-ject-turntable",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/BjorntobeWild/pro-ject-turntable/issues",
+  "loggers": ["custom_components.pro_ject_turntable"],
+  "requirements": [],
+  "version": "0.2.0",
+  "zeroconf": [
+    {
+      "type": "_sues800device._tcp.local.",
+      "properties": { "manufacturer": "pro-ject*" }
+    }
+  ]
+}

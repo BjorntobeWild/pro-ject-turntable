@@ -1,0 +1,155 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Pro-Ject turntable",
+        "description": "Enter the IP address of your streaming turntable.",
+        "data": {
+          "host": "IP address"
+        },
+        "data_description": {
+          "host": "The address of the turntable on your network. The Pro-Ject Control app and your router both show it."
+        }
+      },
+      "reconfigure": {
+        "title": "Pro-Ject turntable",
+        "description": "Enter the new address of this turntable.",
+        "data": {
+          "host": "IP address"
+        },
+        "data_description": {
+          "host": "The address of the turntable on your network. The Pro-Ject Control app and your router both show it."
+        }
+      },
+      "confirm": {
+        "title": "Pro-Ject turntable",
+        "description": "Do you want to add {name} at {host}?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect. Check the address and that the turntable is plugged in.",
+      "not_turntable": "This device answers, but it does not look like a Pro-Ject streaming turntable."
+    },
+    "abort": {
+      "already_configured": "This turntable is already set up.",
+      "cannot_connect": "Cannot connect. Check the address and that the turntable is plugged in.",
+      "not_turntable": "This device answers, but it does not look like a Pro-Ject streaming turntable.",
+      "unique_id_mismatch": "This is a different turntable.",
+      "reconfigure_successful": "The new address was saved."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Who may change settings?",
+        "description": "Everyone can turn the turntable on and off. Here you choose who may change its other settings. Administrators and automations always may.\n\nThis applies inside Home Assistant only. Anyone on your network can still use the Pro-Ject Control app or the web page of the turntable.",
+        "data": {
+          "settings_access": "Settings may be changed by",
+          "allowed_users": "Selected users"
+        },
+        "data_description": {
+          "allowed_users": "Only used with “Administrators and selected users”."
+        }
+      }
+    }
+  },
+  "selector": {
+    "settings_access": {
+      "options": {
+        "everyone": "Everyone",
+        "admins": "Administrators only",
+        "selected": "Administrators and selected users"
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "power": {
+        "name": "Power"
+      },
+      "autoplay": {
+        "name": "Start streaming when a record plays"
+      },
+      "lossless": {
+        "name": "Lossless audio"
+      },
+      "second_stream": {
+        "name": "Second stream"
+      },
+      "mute": {
+        "name": "Mute"
+      },
+      "loudness": {
+        "name": "Loudness"
+      },
+      "equalizer": {
+        "name": "Equalizer"
+      }
+    },
+    "select": {
+      "auto_standby": {
+        "name": "Auto standby",
+        "state": {
+          "off": "Off",
+          "5_minutes": "5 minutes",
+          "10_minutes": "10 minutes",
+          "20_minutes": "20 minutes",
+          "30_minutes": "30 minutes"
+        }
+      },
+      "latency": {
+        "name": "Stream delay",
+        "state": {
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
+      },
+      "language": {
+        "name": "Language of the turntable",
+        "state": {
+          "english": "English",
+          "german": "German"
+        }
+      },
+      "autoplay_speaker": {
+        "name": "Speaker for automatic streaming",
+        "state": {
+          "none": "None"
+        }
+      }
+    },
+    "number": {
+      "volume": {
+        "name": "Volume"
+      },
+      "balance": {
+        "name": "Balance"
+      },
+      "bass": {
+        "name": "Bass"
+      },
+      "treble": {
+        "name": "Treble"
+      },
+      "equalizer_band": {
+        "name": "Equalizer {frequency} Hz"
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "The turntable does not answer: {error}"
+    },
+    "write_failed": {
+      "message": "The turntable did not accept the change: {error}"
+    },
+    "wrong_device": {
+      "message": "The device at this address is not the turntable that was set up."
+    },
+    "not_allowed": {
+      "message": "You are not allowed to change the settings of the turntable. Ask an administrator of Home Assistant."
+    }
+  }
+}

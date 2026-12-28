@@ -1,0 +1,155 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Pro-Ject skivspelare",
+        "description": "Ange IP-adressen till din strömmande skivspelare.",
+        "data": {
+          "host": "IP-adress"
+        },
+        "data_description": {
+          "host": "Skivspelarens adress i ditt nätverk. Den visas i appen Pro-Ject Control och i routern."
+        }
+      },
+      "reconfigure": {
+        "title": "Pro-Ject skivspelare",
+        "description": "Ange den nya adressen till den här skivspelaren.",
+        "data": {
+          "host": "IP-adress"
+        },
+        "data_description": {
+          "host": "Skivspelarens adress i ditt nätverk. Den visas i appen Pro-Ject Control och i routern."
+        }
+      },
+      "confirm": {
+        "title": "Pro-Ject skivspelare",
+        "description": "Vill du lägga till {name} på {host}?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Kan inte ansluta. Kontrollera adressen och att skivspelaren har ström.",
+      "not_turntable": "Enheten svarar, men ser inte ut att vara en strömmande skivspelare från Pro-Ject."
+    },
+    "abort": {
+      "already_configured": "Den här skivspelaren är redan tillagd.",
+      "cannot_connect": "Kan inte ansluta. Kontrollera adressen och att skivspelaren har ström.",
+      "not_turntable": "Enheten svarar, men ser inte ut att vara en strömmande skivspelare från Pro-Ject.",
+      "unique_id_mismatch": "Det här är en annan skivspelare.",
+      "reconfigure_successful": "Den nya adressen har sparats."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Vem får ändra inställningar?",
+        "description": "Alla kan slå på och stänga av skivspelaren. Här väljer du vem som får ändra de andra inställningarna. Administratörer och automationer får alltid det.\n\nDetta gäller bara i Home Assistant. Alla i ditt nätverk kan fortfarande använda appen Pro-Ject Control eller skivspelarens webbsida.",
+        "data": {
+          "settings_access": "Inställningar får ändras av",
+          "allowed_users": "Valda användare"
+        },
+        "data_description": {
+          "allowed_users": "Används bara med ”Administratörer och valda användare”."
+        }
+      }
+    }
+  },
+  "selector": {
+    "settings_access": {
+      "options": {
+        "everyone": "Alla",
+        "admins": "Bara administratörer",
+        "selected": "Administratörer och valda användare"
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "power": {
+        "name": "Ström"
+      },
+      "autoplay": {
+        "name": "Börja strömma när en skiva spelas"
+      },
+      "lossless": {
+        "name": "Förlustfritt ljud"
+      },
+      "second_stream": {
+        "name": "Andra strömmen"
+      },
+      "mute": {
+        "name": "Ljud av"
+      },
+      "loudness": {
+        "name": "Loudness"
+      },
+      "equalizer": {
+        "name": "Equalizer"
+      }
+    },
+    "select": {
+      "auto_standby": {
+        "name": "Automatiskt viloläge",
+        "state": {
+          "off": "Av",
+          "5_minutes": "5 minuter",
+          "10_minutes": "10 minuter",
+          "20_minutes": "20 minuter",
+          "30_minutes": "30 minuter"
+        }
+      },
+      "latency": {
+        "name": "Strömmens fördröjning",
+        "state": {
+          "low": "Låg",
+          "medium": "Medel",
+          "high": "Hög"
+        }
+      },
+      "language": {
+        "name": "Skivspelarens språk",
+        "state": {
+          "english": "Engelska",
+          "german": "Tyska"
+        }
+      },
+      "autoplay_speaker": {
+        "name": "Högtalare för automatisk strömning",
+        "state": {
+          "none": "Ingen"
+        }
+      }
+    },
+    "number": {
+      "volume": {
+        "name": "Volym"
+      },
+      "balance": {
+        "name": "Balans"
+      },
+      "bass": {
+        "name": "Bas"
+      },
+      "treble": {
+        "name": "Diskant"
+      },
+      "equalizer_band": {
+        "name": "Equalizer {frequency} Hz"
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "Skivspelaren svarar inte: {error}"
+    },
+    "write_failed": {
+      "message": "Skivspelaren tog inte emot ändringen: {error}"
+    },
+    "wrong_device": {
+      "message": "Enheten på den här adressen är inte den skivspelare som lades till."
+    },
+    "not_allowed": {
+      "message": "Du får inte ändra skivspelarens inställningar. Fråga en administratör för Home Assistant."
+    }
+  }
+}
